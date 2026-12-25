@@ -1,0 +1,186 @@
+{
+  "mode": "weekly",
+  "rotation": 0,
+  "scans": [
+    {
+      "company": "firm-a",
+      "scope": "all",
+      "at": "2032-04-01T06:00:00+08:00",
+      "reported": 5,
+      "parse_ok": true,
+      "jobs": [
+        {
+          "id": "p1",
+          "title": "Design engineer",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Prepare preliminary drawings."
+        },
+        {
+          "id": "p2",
+          "title": "Lab technician",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Check sample equipment."
+        },
+        {
+          "id": "p3",
+          "title": "Workshop coordinator",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Reserve prototype materials."
+        },
+        {
+          "id": "p4",
+          "title": "Office assistant",
+          "department": "Workshop",
+          "location": "District A",
+          "description": ""
+        },
+        {
+          "id": "p5",
+          "title": "Manufacturing architect",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Set up a pilot line."
+        }
+      ]
+    },
+    {
+      "company": "firm-a",
+      "scope": "all",
+      "at": "2032-04-02T06:00:00+08:00",
+      "reported": 5,
+      "parse_ok": true,
+      "jobs": [
+        {
+          "id": "p1",
+          "title": "Design engineer",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Prepare preliminary drawings."
+        },
+        {
+          "id": "p2",
+          "title": "Lab technician",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Check sample equipment."
+        }
+      ]
+    },
+    {
+      "company": "firm-a",
+      "scope": "all",
+      "at": "2032-04-03T06:00:00+08:00",
+      "reported": 5,
+      "parse_ok": true,
+      "jobs": [
+        {
+          "id": "p1",
+          "title": "Design engineer",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Prepare drawings for repeat production."
+        },
+        {
+          "id": "p2",
+          "title": "Lab technician",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Check sample equipment."
+        },
+        {
+          "id": "p4",
+          "title": "Office assistant",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Order office supplies."
+        },
+        {
+          "id": "p5",
+          "title": "Manufacturing architect",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Set up a pilot line."
+        },
+        {
+          "id": "p6",
+          "title": "Inventory lead",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Manage spare parts for trial units."
+        }
+      ]
+    },
+    {
+      "company": "firm-a",
+      "scope": "all",
+      "at": "2032-04-04T06:00:00+08:00",
+      "reported": 6,
+      "parse_ok": true,
+      "jobs": [
+        {
+          "id": "p1",
+          "title": "Design engineer",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Prepare drawings for repeat production."
+        },
+        {
+          "id": "p2",
+          "title": "Lab technician",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Check sample equipment."
+        },
+        {
+          "id": "p4",
+          "title": "Office assistant",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Order office supplies."
+        },
+        {
+          "id": "p5",
+          "title": "Manufacturing architect",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Set up a pilot line."
+        },
+        {
+          "id": "p6",
+          "title": "Inventory lead",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Manage spare parts for trial units."
+        },
+        {
+          "id": "p7",
+          "title": "Test engineer",
+          "department": "Workshop",
+          "location": "District A",
+          "description": "Track equipment faults."
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "company": "firm-a",
+      "ids": [
+        "p1",
+        "p6"
+      ],
+      "observation": "One role prepares drawings for repeat production and another manages spare parts for trials.",
+      "hypothesis": "The workshop may be preparing to build multiple units.",
+      "alternative": "Both roles may support maintenance of a single prototype.",
+      "next_check": "Look for a release of a standard parts catalog.",
+      "novelty": 4,
+      "importance": 4,
+      "evidence": 4,
+      "verified_context": false,
+      "veto": false
+    }
+  ]
+}
